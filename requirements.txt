@@ -1,0 +1,6 @@
+# Mailgun Template Migration Tool
+# Copyright (c) 2025 Bart Verhaegh
+# Licensed under the MIT License
+
+requests>=2.31.0
+
