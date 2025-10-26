@@ -1,5 +1,7 @@
 # Template files
 templates/
+templates-tmp/
+templates*/
 
 # Python
 __pycache__/
@@ -23,5 +25,3 @@ ENV/
 .DS_Store
 Thumbs.db
 
-templates*/
-templates/
